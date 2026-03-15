@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>System Access</title>
+<style>
+body{
+  background:black;
+  color:#00ff00;
+  font-family:monospace;
+  font-size:20px;
+  padding:20px;
+}
+#msg{
+  margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="msg"></div>
+
+<script>
+let text = [
+"Connecting to secure server...",
+"Bypassing firewall...",
+"Accessing encrypted files...",
+"Decrypting messages...",
+"System override complete...",
+"",
+"cục dàng ơi đừng buồn nữa nha ❤️"
+];
+
+let i = 0;
+function typeLine(){
+  if(i < text.length){
+    document.getElementById("msg").innerHTML += text[i] + "<br>";
+    i++;
+    setTimeout(typeLine, 1000);
+  }
+}
+typeLine();
+</script>
+
+</body>
+</html>
